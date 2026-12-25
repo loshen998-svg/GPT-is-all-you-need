@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Codex Cloud Test</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      background: #eff5ff;
+      color: #13264b;
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+    main {
+      box-sizing: border-box;
+      width: min(30rem, 92%);
+      padding: 3rem 1rem 1.5rem;
+      text-align: center;
+      background: white;
+      border-radius: 1.5rem;
+      box-shadow: 0 1rem 3rem #17387612;
+    }
+    h1 { font-size: clamp(1.5rem, 6vw, 2.25rem); margin: 0 0 1.5rem; }
+    button {
+      padding: .75rem 2rem;
+      border: none;
+      border-radius: 2rem;
+      background: #254fce;
+      color: white;
+      font: inherit;
+      cursor: pointer;
+    }
+    button:hover { background: #193ca5; }
+    p { min-height: 1.5em; color: #087052; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Codex Cloud Test</h1>
+    <button type="button">测试点击</button>
+    <p role="status"></p>
+  </main>
+  <script>
+    document.querySelector('button').addEventListener('click', () => {
+      document.querySelector('[role="status"]').textContent = '点击成功，JavaScript 运行正常！';
+    });
+  </script>
+</body>
+</html>
